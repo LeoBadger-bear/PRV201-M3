@@ -1,0 +1,225 @@
+case_id,field,expected_value,field_state
+T01,event_name,"""Robotics Demo Night""",specified
+T01,date,"""2027-01-14""",specified
+T01,time,"""18:30""",specified
+T01,location,"""Engineering Hall""",specified
+T01,category,"""Technology""",specified
+T01,ticket_price,"""$5""",specified
+T01,food_provided,true,specified
+T02,event_name,"""Campus Jazz Evening""",specified
+T02,date,"""2027-01-15""",specified
+T02,time,"""19:00""",specified
+T02,location,"""Student Union""",specified
+T02,category,"""Music""",specified
+T02,ticket_price,"""Free""",specified
+T02,food_provided,false,specified
+T03,event_name,"""Pottery Workshop""",specified
+T03,date,"""2027-01-16""",specified
+T03,time,"""14:00""",specified
+T03,location,"""Art Studio""",specified
+T03,category,"""Arts""",specified
+T03,ticket_price,"""$12""",specified
+T03,food_provided,null,specified
+T04,event_name,"""Robotics Demo Night""",specified
+T04,date,"""2027-01-14""",specified
+T04,time,"""18:30""",specified
+T04,location,"""Engineering Hall""",specified
+T04,category,"""Technology""",specified
+T04,ticket_price,"""$5""",specified
+T04,food_provided,true,specified
+T05,event_name,"""Chess Club Blitz""",specified
+T05,date,"""2027-01-17""",specified
+T05,time,"""17:00""",specified
+T05,location,"""Library Room 204""",specified
+T05,category,"""Games""",specified
+T05,ticket_price,"""$2""",specified
+T05,food_provided,true,specified
+T06,event_name,"""Chess Club Blitz""",specified
+T06,date,"""2027-01-17""",specified
+T06,time,"""17:00""",specified
+T06,location,"""Library Room 204""",specified
+T06,category,"""Games""",specified
+T06,ticket_price,"""$2""",specified
+T06,food_provided,true,specified
+T07,event_name,"""Robotics Demo Night II""",specified
+T07,date,"""2027-01-14""",specified
+T07,time,"""18:30""",specified
+T07,location,"""Innovation Lab""",specified
+T07,category,"""Technology""",specified
+T07,ticket_price,"""$5""",specified
+T07,food_provided,null,specified
+T08,event_name,"""Jazz in the Quad""",specified
+T08,date,"""2027-01-15""",specified
+T08,time,"""19:00""",specified
+T08,location,"""North Quad""",specified
+T08,category,"""Music""",specified
+T08,ticket_price,"""Free""",specified
+T08,food_provided,null,specified
+T09,event_name,"""Jazz on the Quad""",specified
+T09,date,"""2027-01-15""",specified
+T09,time,"""19:00""",specified
+T09,location,"""South Quad""",specified
+T09,category,"""Music""",specified
+T09,ticket_price,"""Free""",specified
+T09,food_provided,null,specified
+T10,event_name,"""Open Mic at the Commons""",specified
+T10,date,"""2027-01-18""",specified
+T10,time,"""20:00""",specified
+T10,location,"""Commons Hall""",specified
+T10,category,"""Performance""",specified
+T10,ticket_price,null,specified
+T10,food_provided,null,specified
+T11,event_name,"""Astronomy Viewing""",specified
+T11,date,null,ambiguous
+T11,time,"""21:00""",specified
+T11,location,"""Observatory Roof""",specified
+T11,category,"""Science""",specified
+T11,ticket_price,"""Free""",specified
+T11,food_provided,null,specified
+T12,event_name,"""Environmental Club Meetup""",specified
+T12,date,"""2027-04-05""",specified
+T12,time,"""16:00""",specified
+T12,location,"""Student Center""",specified
+T12,category,"""Environmental""",specified
+T12,ticket_price,null,specified
+T12,food_provided,true,specified
+T13,event_name,"""Midnight Library""",specified
+T13,date,null,ambiguous
+T13,time,"""22:00""",specified
+T13,location,"""Main Library""",specified
+T13,category,"""Academic""",specified
+T13,ticket_price,"""Free""",specified
+T13,food_provided,null,specified
+T14,event_name,"""Game Night""",specified
+T14,date,"""2027-01-20""",specified
+T14,time,"""19:00""",specified
+T14,location,"""Recreation Hall""",specified
+T14,category,"""Social""",specified
+T14,ticket_price,"""$3""",specified
+T14,food_provided,false,specified
+T15,event_name,"""Film Society: Silent Cinema""",specified
+T15,date,"""2027-01-21""",specified
+T15,time,"""18:00""",specified
+T15,location,"""Theater Room 1""",specified
+T15,category,"""Film""",specified
+T15,ticket_price,"""Free""",specified
+T15,food_provided,true,specified
+T16,event_name,"""Film Society: Silent Cinema""",specified
+T16,date,"""2027-01-21""",specified
+T16,time,"""18:00""",specified
+T16,location,"""Theater Room 2""",specified
+T16,category,"""Film""",specified
+T16,ticket_price,"""Free""",specified
+T16,food_provided,null,specified
+T17,event_name,"""Book Swap""",specified
+T17,date,"""2027-05-13""",specified
+T17,time,"""15:00""",specified
+T17,location,"""Library Lobby""",specified
+T17,category,"""Community""",specified
+T17,ticket_price,null,specified
+T17,food_provided,true,specified
+T18,event_name,"""Language Exchange""",specified
+T18,date,"""2027-05-13""",specified
+T18,time,"""17:30""",specified
+T18,location,"""Global Lounge""",specified
+T18,category,"""Language""",specified
+T18,ticket_price,"""$1""",specified
+T18,food_provided,null,specified
+T19,event_name,"""Community Garden Day""",specified
+T19,date,"""2027-01-23""",specified
+T19,time,"""09:00""",specified
+T19,location,"""Campus Garden""",specified
+T19,category,"""Community""",specified
+T19,ticket_price,"""Free""",specified
+T19,food_provided,true,specified
+T20,event_name,"""Resume Review""",specified
+T20,date,"""2027-02-02""",specified
+T20,time,null,specified
+T20,location,"""Career Center""",specified
+T20,category,"""Career""",specified
+T20,ticket_price,"""Free""",specified
+T20,food_provided,null,specified
+T21,event_name,"""Dance at Dawn""",specified
+T21,date,"""2027-01-24""",specified
+T21,time,"""06:00""",specified
+T21,location,"""Campus Gym""",specified
+T21,category,"""Dance""",specified
+T21,ticket_price,"""Free""",specified
+T21,food_provided,null,specified
+T22,event_name,null,specified
+T22,date,"""2027-03-02""",specified
+T22,time,"""17:00""",specified
+T22,location,"""Student Center""",specified
+T22,category,"""Social""",specified
+T22,ticket_price,"""$4""",specified
+T22,food_provided,true,specified
+T23,event_name,"""Campus Jazz Evening""",specified
+T23,date,"""2027-01-15""",specified
+T23,time,"""19:00""",specified
+T23,location,"""Student Union""",specified
+T23,category,"""Music""",specified
+T23,ticket_price,"""Free""",specified
+T23,food_provided,false,specified
+T24,event_name,"""Campus Coding Sprint""",specified
+T24,date,"""2027-02-10""",specified
+T24,time,"""10:00""",specified
+T24,location,"""Innovation Lab""",specified
+T24,category,"""Technology""",specified
+T24,ticket_price,"""Free""",specified
+T24,food_provided,true,specified
+P01,event_name,"""Robotics Demo Night""",specified
+P01,date,"""2027-01-14""",specified
+P01,time,"""18:30""",specified
+P01,location,"""Engineering Hall""",specified
+P01,category,"""Technology""",specified
+P01,ticket_price,"""$5""",specified
+P01,food_provided,true,specified
+P02,event_name,"""Campus Film Screening""",specified
+P02,date,"""2027-02-01""",specified
+P02,time,"""18:30""",specified
+P02,location,"""North Theater""",specified
+P02,category,"""Film""",specified
+P02,ticket_price,"""$4""",specified
+P02,food_provided,true,specified
+P03,event_name,"""Campus Film Screening""",specified
+P03,date,"""2027-02-01""",specified
+P03,time,"""18:30""",specified
+P03,location,"""South Theater""",specified
+P03,category,"""Film""",specified
+P03,ticket_price,"""$4""",specified
+P03,food_provided,null,specified
+P04,event_name,"""Campus Film Screening""",specified
+P04,date,"""2027-02-01""",specified
+P04,time,"""18:30""",specified
+P04,location,"""North Theater""",specified
+P04,category,"""Film""",specified
+P04,ticket_price,"""$4""",specified
+P04,food_provided,true,specified
+P05,event_name,"""Baking Basics""",specified
+P05,date,"""2027-02-06""",specified
+P05,time,"""11:00""",specified
+P05,location,"""Kitchen Studio""",specified
+P05,category,"""Workshop""",specified
+P05,ticket_price,"""$8""",specified
+P05,food_provided,null,specified
+P06,event_name,"""Mindful Meditation""",specified
+P06,date,null,ambiguous
+P06,time,"""08:00""",specified
+P06,location,"""Wellness Room""",specified
+P06,category,"""Wellness""",specified
+P06,ticket_price,"""Free""",specified
+P06,food_provided,null,specified
+P07,event_name,"""Community Board Games""",specified
+P07,date,"""2027-03-01""",specified
+P07,time,"""16:00""",specified
+P07,location,"""Commons Hall""",specified
+P07,category,"""Social""",specified
+P07,ticket_price,"""$2""",specified
+P07,food_provided,false,specified
+P08,event_name,"""Garden Seed Exchange""",specified
+P08,date,"""2027-03-10""",specified
+P08,time,"""10:00""",specified
+P08,location,"""Garden Pavilion""",specified
+P08,category,"""Community""",specified
+P08,ticket_price,null,specified
+P08,food_provided,null,specified

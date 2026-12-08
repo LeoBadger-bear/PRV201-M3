@@ -1,0 +1,582 @@
+{
+  "metadata": {
+    "title": "Campus Event Organizer local-model evaluation dataset",
+    "data_origin": "All 32 announcements and poster artwork in this dataset are synthetic and manually authored for evaluation. No real student or campus announcements are included.",
+    "ground_truth_origin": "Expected values and ambiguous/missing annotations were authored independently from any model output.",
+    "model": "gemma3:4b",
+    "fields": [
+      "event_name",
+      "date",
+      "time",
+      "location",
+      "category",
+      "ticket_price",
+      "food_provided"
+    ]
+  },
+  "announcements": [
+    {
+      "id": "T01",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Robotics Demo Night is on January 14, 2027 at 6:30 PM in Engineering Hall. Category: Technology. Tickets cost $5. Pizza will be provided.",
+      "expected": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T02",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Campus Jazz Evening takes place January 15, 2027 at 7:00 PM in the Student Union. Category: Music. Admission is free. No refreshments will be available.",
+      "expected": {
+        "event_name": "Campus Jazz Evening",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "Student Union",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": false
+      }
+    },
+    {
+      "id": "T03",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Pottery Workshop: January 16, 2027, 2:00 PM, Art Studio. Category: Arts. Registration costs $12.",
+      "expected": {
+        "event_name": "Pottery Workshop",
+        "date": "2027-01-16",
+        "time": "14:00",
+        "location": "Art Studio",
+        "category": "Arts",
+        "ticket_price": "$12",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T04",
+      "source_type": "text",
+      "send_date": "2027-01-02",
+      "text": "Reminder: Robotics Demo Night - January 14, 2027, at 6:30 PM, Engineering Hall. Category: Technology. Admission is $5 and pizza is provided.",
+      "expected": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T05",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Chess Club Blitz is January 17, 2027 at 5:00 PM in Library Room 204. Category: Games. Entry is $2. Snacks will be served.",
+      "expected": {
+        "event_name": "Chess Club Blitz",
+        "date": "2027-01-17",
+        "time": "17:00",
+        "location": "Library Room 204",
+        "category": "Games",
+        "ticket_price": "$2",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T06",
+      "source_type": "text",
+      "send_date": "2027-01-03",
+      "text": "Come to Chess Club Blitz on January 17, 2027, 5 PM, Library Room 204. Category: Games. Tickets cost $2; snacks are served.",
+      "expected": {
+        "event_name": "Chess Club Blitz",
+        "date": "2027-01-17",
+        "time": "17:00",
+        "location": "Library Room 204",
+        "category": "Games",
+        "ticket_price": "$2",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T07",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Robotics Demo Night II is January 14, 2027 at 6:30 PM in Innovation Lab. Category: Technology. Tickets cost $5.",
+      "expected": {
+        "event_name": "Robotics Demo Night II",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Innovation Lab",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T08",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Jazz in the Quad, January 15, 2027 at 7:00 PM, North Quad. Category: Music. Free admission.",
+      "expected": {
+        "event_name": "Jazz in the Quad",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "North Quad",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T09",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Jazz on the Quad is January 15, 2027 at 7:00 PM in South Quad. Category: Music. Admission is free.",
+      "expected": {
+        "event_name": "Jazz on the Quad",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "South Quad",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T10",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Open Mic at the Commons is January 18, 2027 at 8:00 PM in Commons Hall. Category: Performance.",
+      "expected": {
+        "event_name": "Open Mic at the Commons",
+        "date": "2027-01-18",
+        "time": "20:00",
+        "location": "Commons Hall",
+        "category": "Performance",
+        "ticket_price": null,
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T11",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Astronomy Viewing is on 01/02/2027 at 9:00 PM at the Observatory Roof. Category: Science. Admission is free.",
+      "field_state": {
+        "date": "ambiguous"
+      },
+      "expected": {
+        "event_name": "Astronomy Viewing",
+        "date": null,
+        "time": "21:00",
+        "location": "Observatory Roof",
+        "category": "Science",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T12",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Environmental Club Meetup happens April 5, 2027 at 4:00 PM in the Student Center. Category: Environmental. Pizza will be provided.",
+      "expected": {
+        "event_name": "Environmental Club Meetup",
+        "date": "2027-04-05",
+        "time": "16:00",
+        "location": "Student Center",
+        "category": "Environmental",
+        "ticket_price": null,
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T13",
+      "source_type": "text",
+      "send_date": "2027-02-01",
+      "text": "Midnight Library is scheduled for March 10 at 10:00 PM in the Main Library. Category: Academic. Admission is free.",
+      "field_state": {
+        "date": "ambiguous"
+      },
+      "expected": {
+        "event_name": "Midnight Library",
+        "date": null,
+        "time": "22:00",
+        "location": "Main Library",
+        "category": "Academic",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T14",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Game Night is January 20, 2027 at 7:00 PM in Recreation Hall. Category: Social. Admission costs $3. No food will be provided.",
+      "expected": {
+        "event_name": "Game Night",
+        "date": "2027-01-20",
+        "time": "19:00",
+        "location": "Recreation Hall",
+        "category": "Social",
+        "ticket_price": "$3",
+        "food_provided": false
+      }
+    },
+    {
+      "id": "T15",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Film Society: Silent Cinema, January 21, 2027 at 6:00 PM in Theater Room 1. Category: Film. Free admission; popcorn will be served.",
+      "expected": {
+        "event_name": "Film Society: Silent Cinema",
+        "date": "2027-01-21",
+        "time": "18:00",
+        "location": "Theater Room 1",
+        "category": "Film",
+        "ticket_price": "Free",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T16",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Film Society: Silent Cinema is January 21, 2027 at 6:00 PM in Theater Room 2. Category: Film. Free admission.",
+      "expected": {
+        "event_name": "Film Society: Silent Cinema",
+        "date": "2027-01-21",
+        "time": "18:00",
+        "location": "Theater Room 2",
+        "category": "Film",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T17",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Book Swap is on 13/05/2027 at 3:00 PM in Library Lobby. Category: Community. Snacks are available.",
+      "expected": {
+        "event_name": "Book Swap",
+        "date": "2027-05-13",
+        "time": "15:00",
+        "location": "Library Lobby",
+        "category": "Community",
+        "ticket_price": null,
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T18",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Language Exchange: 05/13/2027, 5:30 PM, Global Lounge. Category: Language. Admission is $1.",
+      "expected": {
+        "event_name": "Language Exchange",
+        "date": "2027-05-13",
+        "time": "17:30",
+        "location": "Global Lounge",
+        "category": "Language",
+        "ticket_price": "$1",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T19",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Community Garden Day will be held on 2027-01-23 at 09:00 at Campus Garden. Category: Community. Admission is free and refreshments will be available.",
+      "expected": {
+        "event_name": "Community Garden Day",
+        "date": "2027-01-23",
+        "time": "09:00",
+        "location": "Campus Garden",
+        "category": "Community",
+        "ticket_price": "Free",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T20",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Resume Review is February 2, 2027 at Career Center. Category: Career. Admission is free.",
+      "expected": {
+        "event_name": "Resume Review",
+        "date": "2027-02-02",
+        "time": null,
+        "location": "Career Center",
+        "category": "Career",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T21",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Dance at Dawn takes place January 24, 2027 at 6:00 AM in the Campus Gym. Category: Dance. Free admission.",
+      "expected": {
+        "event_name": "Dance at Dawn",
+        "date": "2027-01-24",
+        "time": "06:00",
+        "location": "Campus Gym",
+        "category": "Dance",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "T22",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "On March 2, 2027, a student gathering will be held at 5:00 PM in the Student Center. Category: Social. Admission costs $4. Snacks will be served.",
+      "expected": {
+        "event_name": null,
+        "date": "2027-03-02",
+        "time": "17:00",
+        "location": "Student Center",
+        "category": "Social",
+        "ticket_price": "$4",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "T23",
+      "source_type": "text",
+      "send_date": "2027-01-02",
+      "text": "Campus Jazz Evening is January 15, 2027, 7:00 PM, Student Union. Category: Music. Free admission. No refreshments will be available.",
+      "expected": {
+        "event_name": "Campus Jazz Evening",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "Student Union",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": false
+      }
+    },
+    {
+      "id": "T24",
+      "source_type": "text",
+      "send_date": "2027-01-01",
+      "text": "Campus Coding Sprint is February 10, 2027 at 10:00 AM in Innovation Lab. Category: Technology. Admission is free. Snacks will be served.",
+      "expected": {
+        "event_name": "Campus Coding Sprint",
+        "date": "2027-02-10",
+        "time": "10:00",
+        "location": "Innovation Lab",
+        "category": "Technology",
+        "ticket_price": "Free",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "P01",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_lines": [
+        "Robotics Demo Night",
+        "Date: January 14, 2027",
+        "Time: 6:30 PM",
+        "Location: Engineering Hall",
+        "Category: Technology",
+        "Tickets: $5",
+        "Pizza will be provided"
+      ],
+      "expected": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "P02",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_lines": [
+        "Campus Film Screening",
+        "Date: February 1, 2027",
+        "Time: 6:30 PM",
+        "Location: North Theater",
+        "Category: Film",
+        "Admission: $4",
+        "Popcorn will be provided"
+      ],
+      "expected": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "North Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "P03",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_lines": [
+        "Campus Film Screening",
+        "Date: February 1, 2027",
+        "Time: 6:30 PM",
+        "Location: South Theater",
+        "Category: Film",
+        "Admission: $4"
+      ],
+      "expected": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "South Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "P04",
+      "source_type": "poster",
+      "send_date": "2027-01-03",
+      "poster_lines": [
+        "Campus Film Screening",
+        "Date: February 1, 2027",
+        "Time: 6:30 PM",
+        "Location: North Theater",
+        "Category: Film",
+        "Admission: $4",
+        "Popcorn will be provided"
+      ],
+      "expected": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "North Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": true
+      }
+    },
+    {
+      "id": "P05",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_lines": [
+        "Baking Basics",
+        "Date: February 6, 2027",
+        "Time: 11:00 AM",
+        "Location: Kitchen Studio",
+        "Category: Workshop",
+        "Registration: $8"
+      ],
+      "expected": {
+        "event_name": "Baking Basics",
+        "date": "2027-02-06",
+        "time": "11:00",
+        "location": "Kitchen Studio",
+        "category": "Workshop",
+        "ticket_price": "$8",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "P06",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_lines": [
+        "Mindful Meditation",
+        "Date: 07/08/2027",
+        "Time: 8:00 AM",
+        "Location: Wellness Room",
+        "Category: Wellness",
+        "Admission: Free"
+      ],
+      "field_state": {
+        "date": "ambiguous"
+      },
+      "expected": {
+        "event_name": "Mindful Meditation",
+        "date": null,
+        "time": "08:00",
+        "location": "Wellness Room",
+        "category": "Wellness",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "id": "P07",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_lines": [
+        "Community Board Games",
+        "Date: March 1, 2027",
+        "Time: 4:00 PM",
+        "Location: Commons Hall",
+        "Category: Social",
+        "Tickets: $2",
+        "No snacks will be provided"
+      ],
+      "expected": {
+        "event_name": "Community Board Games",
+        "date": "2027-03-01",
+        "time": "16:00",
+        "location": "Commons Hall",
+        "category": "Social",
+        "ticket_price": "$2",
+        "food_provided": false
+      }
+    },
+    {
+      "id": "P08",
+      "source_type": "poster",
+      "send_date": "2027-01-02",
+      "poster_rotation": 90,
+      "poster_lines": [
+        "Garden Seed Exchange",
+        "Date: March 10, 2027",
+        "Time: 10:00 AM",
+        "Location: Garden Pavilion",
+        "Category: Community"
+      ],
+      "expected": {
+        "event_name": "Garden Seed Exchange",
+        "date": "2027-03-10",
+        "time": "10:00",
+        "location": "Garden Pavilion",
+        "category": "Community",
+        "ticket_price": null,
+        "food_provided": null
+      }
+    }
+  ],
+  "duplicate_pairs": [
+    {"left": "T01", "right": "T04", "is_duplicate": true, "rationale": "Same Robotics Demo Night occurrence, announced twice."},
+    {"left": "T01", "right": "P01", "is_duplicate": true, "rationale": "Same Robotics Demo Night occurrence in text and poster form."},
+    {"left": "T04", "right": "P01", "is_duplicate": true, "rationale": "Both repeat the Robotics Demo Night occurrence."},
+    {"left": "T05", "right": "T06", "is_duplicate": true, "rationale": "Same Chess Club Blitz occurrence, phrased differently."},
+    {"left": "T02", "right": "T23", "is_duplicate": true, "rationale": "Same Campus Jazz Evening occurrence, announced twice."},
+    {"left": "P02", "right": "P04", "is_duplicate": true, "rationale": "Same Campus Film Screening poster event."},
+    {"left": "T01", "right": "T07", "is_duplicate": false, "rationale": "Similar title and same date/time, but the event name suffix and venue identify a distinct event."},
+    {"left": "T08", "right": "T09", "is_duplicate": false, "rationale": "Similar Jazz on/in the Quad titles but different named venues."},
+    {"left": "T15", "right": "T16", "is_duplicate": false, "rationale": "Same film title and time but separate theater rooms."},
+    {"left": "P02", "right": "P03", "is_duplicate": false, "rationale": "Same screening title and schedule but North versus South Theater."},
+    {"left": "T02", "right": "T08", "is_duplicate": false, "rationale": "Jazz-themed events at different venues with different event names."},
+    {"left": "T05", "right": "T07", "is_duplicate": false, "rationale": "Different event names and dates; a negative comparison for same-day events."}
+  ]
+}

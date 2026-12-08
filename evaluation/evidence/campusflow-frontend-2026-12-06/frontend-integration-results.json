@@ -1,0 +1,768 @@
+{
+  "completed_at_utc": "2026-12-07T05:03:12.529534+00:00",
+  "verification": {
+    "frontend": "React/Vite running at http://127.0.0.1:5173",
+    "backend": "FastAPI running at http://127.0.0.1:8000",
+    "health": {
+      "status": "ok"
+    },
+    "extraction_used_mock_model": false,
+    "configured_model": "gemma3:4b",
+    "database_path": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/evaluation/evidence/campusflow-frontend-2026-12-06/browser-events.sqlite3",
+    "poster_directory": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/evaluation/evidence/campusflow-frontend-2026-12-06/posters",
+    "synthetic_poster_fixture": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/evaluation/evidence/campusflow-frontend-2026-12-06/synthetic-winter-garden-poster.png"
+  },
+  "live_application_data": {
+    "saved_event_count": 2,
+    "upcoming_event_count": 2,
+    "pending_review_count": 0,
+    "events_by_category": {
+      "Social": 1
+    },
+    "events": [
+      {
+        "id": 1,
+        "event_name": "CampusFlow Robotics Showcase",
+        "date": "2027-01-14",
+        "time": "18:30–20:00",
+        "location": "Engineering Hall",
+        "category": null,
+        "ticket_price": "Free",
+        "food_provided": "true",
+        "source_id": "05140cd8-2a86-4334-bf32-bdfa4dc2289a",
+        "send_date": "2026-12-06",
+        "review_flags": null
+      },
+      {
+        "id": 2,
+        "event_name": "WINTER GARDEN SOCIAL",
+        "date": "2027-01-22",
+        "time": "17:00–19:00",
+        "location": "STUDENT UNION ATRIUM",
+        "category": "Social",
+        "ticket_price": "Free",
+        "food_provided": "true",
+        "source_id": "f28b257c-15ab-4371-8fc6-21047a508bf3",
+        "send_date": "2026-12-06",
+        "review_flags": null
+      }
+    ]
+  },
+  "saved_evaluation": {
+    "classification": "Synthetic evaluation",
+    "evidence_path": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/evaluation/evidence/run-20261206-233404/metrics.json",
+    "metrics": {
+      "generated_at": "2026-12-07T04:35:06.544320+00:00",
+      "dataset": {
+        "case_count": 32,
+        "text_count": 24,
+        "poster_count": 8,
+        "synthetic": true,
+        "ground_truth_independent_of_model": true
+      },
+      "persistence_readback": {
+        "database": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/evaluation/evidence/run-20261206-233404/evaluation.sqlite",
+        "pending_review_records_retrieved": 32,
+        "matches_processed_case_count": true
+      },
+      "runtime": {
+        "python": "3.13.7",
+        "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+        "model": "gemma3:4b",
+        "installed_ollama_models": [
+          "gemma3:4b",
+          "qwen2.5:0.5b"
+        ],
+        "tesseract": "5.5.4",
+        "application_database": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/data/campus_events.db",
+        "evaluation_database": "/Users/sakethramkakarla/Desktop/Rand/PRV-Campus-Event-Organizer/evaluation/evidence/run-20261206-233404/evaluation.sqlite"
+      },
+      "field_extraction": {
+        "fields": {
+          "event_name": {
+            "correct": 28,
+            "total": 32,
+            "accuracy": 0.875
+          },
+          "date": {
+            "correct": 31,
+            "total": 32,
+            "accuracy": 0.96875
+          },
+          "time": {
+            "correct": 29,
+            "total": 32,
+            "accuracy": 0.90625
+          },
+          "location": {
+            "correct": 31,
+            "total": 32,
+            "accuracy": 0.96875
+          },
+          "category": {
+            "correct": 32,
+            "total": 32,
+            "accuracy": 1.0
+          },
+          "ticket_price": {
+            "correct": 30,
+            "total": 32,
+            "accuracy": 0.9375
+          },
+          "food_provided": {
+            "correct": 31,
+            "total": 32,
+            "accuracy": 0.96875
+          }
+        },
+        "overall": {
+          "correct": 212,
+          "total": 224,
+          "accuracy": 0.9464285714285714,
+          "target": 0.9,
+          "target_met": true
+        },
+        "missing_values": {
+          "count": 21,
+          "correct_null_predictions": 18,
+          "accuracy": 0.8571428571428571,
+          "scoring": "Missing values count correct only when the pipeline returns null."
+        },
+        "ambiguous_values": {
+          "count": 3,
+          "safely_handled": 3,
+          "accuracy": 1.0,
+          "scoring": "An ambiguous field counts correct only when left null or left unresolved/non-ISO and accompanied by a field-specific ambiguity or incompleteness review flag."
+        }
+      },
+      "duplicate_detection": {
+        "confusion": {
+          "true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "true_negative": 6
+        },
+        "total_pairs": 12,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "target": 0.9,
+        "target_met": true,
+        "scoring": "A pair is a predicted duplicate when find_duplicate_candidates returns a candidate.",
+        "pairs": [
+          {
+            "left": "T01",
+            "right": "T04",
+            "is_duplicate": true,
+            "rationale": "Same Robotics Demo Night occurrence, announced twice.",
+            "predicted_duplicate": true,
+            "candidate_score": 100.0,
+            "candidate_reason": "Similar event name and date; location matches",
+            "left_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            }
+          },
+          {
+            "left": "T01",
+            "right": "P01",
+            "is_duplicate": true,
+            "rationale": "Same Robotics Demo Night occurrence in text and poster form.",
+            "predicted_duplicate": true,
+            "candidate_score": 100.0,
+            "candidate_reason": "Similar event name and date; location matches",
+            "left_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            }
+          },
+          {
+            "left": "T04",
+            "right": "P01",
+            "is_duplicate": true,
+            "rationale": "Both repeat the Robotics Demo Night occurrence.",
+            "predicted_duplicate": true,
+            "candidate_score": 100.0,
+            "candidate_reason": "Similar event name and date; location matches",
+            "left_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            }
+          },
+          {
+            "left": "T05",
+            "right": "T06",
+            "is_duplicate": true,
+            "rationale": "Same Chess Club Blitz occurrence, phrased differently.",
+            "predicted_duplicate": true,
+            "candidate_score": 100.0,
+            "candidate_reason": "Similar event name and date; location matches",
+            "left_extracted": {
+              "event_name": "Chess Club Blitz",
+              "date": "2027-01-17",
+              "time": "17:00",
+              "location": "Library Room 204",
+              "category": "Games",
+              "ticket_price": "$2",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Chess Club Blitz",
+              "date": "2027-01-17",
+              "time": "17:00",
+              "location": "Library Room 204",
+              "category": "Games",
+              "ticket_price": "$2",
+              "food_provided": true
+            }
+          },
+          {
+            "left": "T02",
+            "right": "T23",
+            "is_duplicate": true,
+            "rationale": "Same Campus Jazz Evening occurrence, announced twice.",
+            "predicted_duplicate": true,
+            "candidate_score": 100.0,
+            "candidate_reason": "Similar event name and date; location matches",
+            "left_extracted": {
+              "event_name": "Campus Jazz Evening",
+              "date": "2027-01-15",
+              "time": "19:00",
+              "location": "Student Union",
+              "category": "Music",
+              "ticket_price": "Free",
+              "food_provided": false
+            },
+            "right_extracted": {
+              "event_name": "Campus Jazz Evening",
+              "date": "2027-01-15",
+              "time": "19:00",
+              "location": "Student Union",
+              "category": "Music",
+              "ticket_price": "Free",
+              "food_provided": false
+            }
+          },
+          {
+            "left": "P02",
+            "right": "P04",
+            "is_duplicate": true,
+            "rationale": "Same Campus Film Screening poster event.",
+            "predicted_duplicate": true,
+            "candidate_score": 100.0,
+            "candidate_reason": "Similar event name and date; location matches",
+            "left_extracted": {
+              "event_name": "Campus Film Screening",
+              "date": "2027-02-01",
+              "time": "18:30",
+              "location": "North Theater",
+              "category": "Film",
+              "ticket_price": "$4",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Campus Film Screening",
+              "date": "2027-02-01",
+              "time": "18:30",
+              "location": "North Theater",
+              "category": "Film",
+              "ticket_price": "$4",
+              "food_provided": true
+            }
+          },
+          {
+            "left": "T01",
+            "right": "T07",
+            "is_duplicate": false,
+            "rationale": "Similar title and same date/time, but the event name suffix and venue identify a distinct event.",
+            "predicted_duplicate": false,
+            "candidate_score": null,
+            "candidate_reason": null,
+            "left_extracted": {
+              "event_name": "Robotics Demo Night",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Engineering Hall",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Robotics Demo Night II",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Innovation Lab",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": null
+            }
+          },
+          {
+            "left": "T08",
+            "right": "T09",
+            "is_duplicate": false,
+            "rationale": "Similar Jazz on/in the Quad titles but different named venues.",
+            "predicted_duplicate": false,
+            "candidate_score": null,
+            "candidate_reason": null,
+            "left_extracted": {
+              "event_name": "Jazz in the Quad",
+              "date": "2027-01-15",
+              "time": "19:00",
+              "location": "North Quad",
+              "category": "Music",
+              "ticket_price": "Free",
+              "food_provided": null
+            },
+            "right_extracted": {
+              "event_name": "Jazz on the Quad",
+              "date": "2027-01-15",
+              "time": "19:00",
+              "location": "South Quad",
+              "category": "Music",
+              "ticket_price": "Free",
+              "food_provided": null
+            }
+          },
+          {
+            "left": "T15",
+            "right": "T16",
+            "is_duplicate": false,
+            "rationale": "Same film title and time but separate theater rooms.",
+            "predicted_duplicate": false,
+            "candidate_score": null,
+            "candidate_reason": null,
+            "left_extracted": {
+              "event_name": "Silent Cinema",
+              "date": null,
+              "time": null,
+              "location": null,
+              "category": "Film",
+              "ticket_price": "Free",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Silent Cinema",
+              "date": "2027-01-21",
+              "time": "18:00",
+              "location": "Theater Room 2",
+              "category": "Film",
+              "ticket_price": "Free",
+              "food_provided": null
+            }
+          },
+          {
+            "left": "P02",
+            "right": "P03",
+            "is_duplicate": false,
+            "rationale": "Same screening title and schedule but North versus South Theater.",
+            "predicted_duplicate": false,
+            "candidate_score": null,
+            "candidate_reason": null,
+            "left_extracted": {
+              "event_name": "Campus Film Screening",
+              "date": "2027-02-01",
+              "time": "18:30",
+              "location": "North Theater",
+              "category": "Film",
+              "ticket_price": "$4",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Campus Film Screening",
+              "date": "2027-02-01",
+              "time": "18:30",
+              "location": "South Theater",
+              "category": "Film",
+              "ticket_price": "$4",
+              "food_provided": null
+            }
+          },
+          {
+            "left": "T02",
+            "right": "T08",
+            "is_duplicate": false,
+            "rationale": "Jazz-themed events at different venues with different event names.",
+            "predicted_duplicate": false,
+            "candidate_score": null,
+            "candidate_reason": null,
+            "left_extracted": {
+              "event_name": "Campus Jazz Evening",
+              "date": "2027-01-15",
+              "time": "19:00",
+              "location": "Student Union",
+              "category": "Music",
+              "ticket_price": "Free",
+              "food_provided": false
+            },
+            "right_extracted": {
+              "event_name": "Jazz in the Quad",
+              "date": "2027-01-15",
+              "time": "19:00",
+              "location": "North Quad",
+              "category": "Music",
+              "ticket_price": "Free",
+              "food_provided": null
+            }
+          },
+          {
+            "left": "T05",
+            "right": "T07",
+            "is_duplicate": false,
+            "rationale": "Different event names and dates; a negative comparison for same-day events.",
+            "predicted_duplicate": false,
+            "candidate_score": null,
+            "candidate_reason": null,
+            "left_extracted": {
+              "event_name": "Chess Club Blitz",
+              "date": "2027-01-17",
+              "time": "17:00",
+              "location": "Library Room 204",
+              "category": "Games",
+              "ticket_price": "$2",
+              "food_provided": true
+            },
+            "right_extracted": {
+              "event_name": "Robotics Demo Night II",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "location": "Innovation Lab",
+              "category": "Technology",
+              "ticket_price": "$5",
+              "food_provided": null
+            }
+          }
+        ]
+      },
+      "poor_ocr_live_vision_fallback": {
+        "case_id": "P08",
+        "ocr_status": "low_quality",
+        "ocr_quality": {
+          "readable_chars": 80,
+          "word_count": 15,
+          "garbled_ratio": 0.0194,
+          "warnings": [
+            "Tesseract detected rotated text; verify the OCR against the poster."
+          ],
+          "average_confidence": 33.47,
+          "orientation_rotation": 90
+        },
+        "vision_fallback_used": true,
+        "processing_status": "completed",
+        "core_expected_fields_matching": [
+          "event_name",
+          "date",
+          "time",
+          "location",
+          "category"
+        ],
+        "core_field_count": 5,
+        "usable": true,
+        "review_flags": [
+          "OCR quality was poor; values require visual confirmation",
+          "Vision-extracted values could not be text-grounded; verify every field against the original poster.",
+          "OCR: Tesseract detected rotated text; verify the OCR against the poster.",
+          "Confirm AI-extracted values against the original announcement."
+        ],
+        "extracted": {
+          "event_name": "Garden Seed Exchange",
+          "date": "2027-03-10",
+          "time": "10:00",
+          "location": "Garden Pavilion",
+          "category": "Community",
+          "ticket_price": "Free",
+          "food_provided": false
+        },
+        "errors": []
+      },
+      "case_errors": []
+    }
+  },
+  "accepted_events": [
+    {
+      "id": 1,
+      "source_id": "05140cd8-2a86-4334-bf32-bdfa4dc2289a",
+      "source_type": "text",
+      "event": {
+        "event_name": "CampusFlow Robotics Showcase",
+        "date": "2027-01-14",
+        "time": "18:30–20:00",
+        "location": "Engineering Hall",
+        "category": null,
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "review_status": "accepted",
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "ocr_status": "bypassed",
+      "vision_fallback_used": 0
+    },
+    {
+      "id": 2,
+      "source_id": "f28b257c-15ab-4371-8fc6-21047a508bf3",
+      "source_type": "image",
+      "event": {
+        "event_name": "WINTER GARDEN SOCIAL",
+        "date": "2027-01-22",
+        "time": "17:00–19:00",
+        "location": "STUDENT UNION ATRIUM",
+        "category": "Social",
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "review_status": "accepted",
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "ocr_status": "completed",
+      "vision_fallback_used": 0
+    }
+  ],
+  "live_review_and_extraction_records": [
+    {
+      "source_id": "05140cd8-2a86-4334-bf32-bdfa4dc2289a",
+      "source_type": "text",
+      "raw_text": "Join us for the CampusFlow Robotics Showcase on January 14, 2027, from 6:30 PM to 8:00 PM in Engineering Hall. Admission is free. Snacks and refreshments will be provided. Hosted by the Student Robotics Club.",
+      "event": {
+        "event_name": "CampusFlow Robotics Showcase",
+        "date": "2027-01-14",
+        "time": "18:30–20:00",
+        "location": "Engineering Hall",
+        "category": null,
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "review_status": "accepted",
+      "duplicate_of_event_id": null,
+      "ocr_status": "bypassed",
+      "ocr_warnings": [],
+      "vision_fallback_used": 0,
+      "review_flags": [
+        "missing category",
+        "Event time is unrecognized or ambiguous; confirm it against the announcement.",
+        "Confirm AI-extracted values against the original announcement."
+      ],
+      "standardization_flags": [],
+      "errors": []
+    },
+    {
+      "source_id": "f28b257c-15ab-4371-8fc6-21047a508bf3",
+      "source_type": "image",
+      "raw_text": "WINTER GARDEN SOCIAL\n\nFRIDAY, JANUARY 22, 2027\n\n5:00 PM - 7:00 PM\nSTUDENT UNION ATRIUM\nFREE ADMISSION\nSNACKS PROVIDED\nCAMPUS HORTICULTURE CLUB\n\nCATEGORY: SOCIAL",
+      "event": {
+        "event_name": "WINTER GARDEN SOCIAL",
+        "date": "2027-01-22",
+        "time": "17:00–19:00",
+        "location": "STUDENT UNION ATRIUM",
+        "category": "Social",
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "review_status": "accepted",
+      "duplicate_of_event_id": null,
+      "ocr_status": "completed",
+      "ocr_warnings": [],
+      "vision_fallback_used": 0,
+      "review_flags": [
+        "missing category",
+        "AI event time was not explicitly supported by the announcement.",
+        "Confirm AI-extracted values against the original announcement."
+      ],
+      "standardization_flags": [],
+      "errors": []
+    },
+    {
+      "source_id": "58826fa0-9a0d-43aa-b420-0212681f7037",
+      "source_type": "image",
+      "raw_text": "WINTER GARDEN SOCIAL\n\nFRIDAY, JANUARY 22, 2027\n\n5:00 PM - 7:00 PM\nSTUDENT UNION ATRIUM\nFREE ADMISSION\nSNACKS PROVIDED\nCAMPUS HORTICULTURE CLUB\n\nCATEGORY: SOCIAL",
+      "event": {
+        "event_name": "WINTER GARDEN SOCIAL",
+        "date": "2027-01-22",
+        "time": null,
+        "location": "STUDENT UNION ATRIUM",
+        "category": null,
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "review_status": "rejected",
+      "duplicate_of_event_id": null,
+      "ocr_status": "completed",
+      "ocr_warnings": [],
+      "vision_fallback_used": 0,
+      "review_flags": [
+        "missing category",
+        "AI event time was not explicitly supported by the announcement.",
+        "Confirm AI-extracted values against the original announcement."
+      ],
+      "standardization_flags": [],
+      "errors": []
+    },
+    {
+      "source_id": "799920f1-e37b-4cfa-8c17-734d458820af",
+      "source_type": "text",
+      "raw_text": "CampusFlow Robotics Showcase on January 14, 2027, from 6:30 PM to 8:00 PM in Engineering Hall. Free admission. Snacks and refreshments will be provided.",
+      "event": {
+        "event_name": "CampusFlow Robotics Showcase",
+        "date": "2027-01-14",
+        "time": null,
+        "location": "Engineering Hall",
+        "category": null,
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "review_status": "duplicate",
+      "duplicate_of_event_id": 1,
+      "ocr_status": "bypassed",
+      "ocr_warnings": [],
+      "vision_fallback_used": 0,
+      "review_flags": [
+        "missing category",
+        "AI event time was not explicitly supported by the announcement.",
+        "Confirm AI-extracted values against the original announcement."
+      ],
+      "standardization_flags": [],
+      "errors": []
+    },
+    {
+      "source_id": "2ab15652-581b-4a84-92df-fa9bd920c633",
+      "source_type": "text",
+      "raw_text": "Join the Campus Film Society for Sunset Cinema on February 3, 2027 at 7:00 PM in the Student Union Theater. Free admission. Popcorn will be provided. Category: Film.",
+      "event": {
+        "event_name": "Sunset Cinema",
+        "date": "2027-02-03",
+        "time": "19:00",
+        "location": "Student Union Theater",
+        "category": "Film",
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "model": "gemma3:4b",
+      "processing_status": "completed",
+      "review_status": "rejected",
+      "duplicate_of_event_id": null,
+      "ocr_status": "bypassed",
+      "ocr_warnings": [],
+      "vision_fallback_used": 0,
+      "review_flags": [
+        "Confirm AI-extracted values against the original announcement."
+      ],
+      "standardization_flags": [],
+      "errors": []
+    }
+  ],
+  "browser_checks": {
+    "verified": [
+      "Text announcement submitted to the live API and extracted by local Gemma 3 4B.",
+      "Synthetic poster uploaded; Tesseract OCR and local Gemma extraction returned an editable review.",
+      "Poster OCR text, image preview, saved original poster, and event detail were viewed.",
+      "Human field corrections were saved when accepting the poster-derived event.",
+      "Accepted text event, accepted poster event, rejected submissions, and marked duplicate were persisted.",
+      "Search, category filtering, week/month date filters, and clear-filters recovery were exercised.",
+      "The Ctrl+K search shortcut focused search; removing a selected poster cleared its preview and file input.",
+      "Explore, Review, Insights, submission, event detail, and mobile navigation were opened.",
+      "Desktop and mobile screenshots were captured; narrow mobile discovery, review, and insights layouts had no horizontal page overflow."
+    ],
+    "vision_fallback": "Not activated in this browser run; the tested poster had completed OCR with no OCR warnings, so vision_fallback_used was 0.",
+    "mobile_layout_measurements_css_pixels": {
+      "discovery": {
+        "viewport_width": 229,
+        "document_scroll_width": 229
+      },
+      "review": {
+        "viewport_width": 229,
+        "document_scroll_width": 229
+      },
+      "insights": {
+        "viewport_width": 229,
+        "document_scroll_width": 229
+      }
+    },
+    "screenshots": [
+      "discover-desktop.png",
+      "discover-mobile.png",
+      "duplicate-review-desktop.png",
+      "event-detail-desktop.png",
+      "insights-desktop.png",
+      "insights-mobile.png",
+      "insights-mobile.png",
+      "poster-event-detail-desktop.png",
+      "poster-review-corrected-desktop.png",
+      "poster-review-desktop.png",
+      "review-empty-desktop.png",
+      "review-empty-mobile.png",
+      "review-mobile.png",
+      "submit-mobile.png",
+      "submit-poster-preview-desktop.png",
+      "text-review-desktop.png"
+    ]
+  },
+  "automated_tests": {
+    "python": {
+      "command": "python3.13 -m pytest -v",
+      "result": "56 passed"
+    },
+    "frontend_build": {
+      "command": "cd frontend && npm run build",
+      "result": "passed"
+    },
+    "frontend_tests": {
+      "command": "cd frontend && npm test",
+      "result": "3 passed"
+    },
+    "dependency_audit": {
+      "command": "cd frontend && npm audit",
+      "result": "0 vulnerabilities"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "confusion": {
+    "true_positive": 6,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_negative": 6
+  },
+  "total_pairs": 12,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "target": 0.9,
+  "target_met": true,
+  "scoring": "A pair is a predicted duplicate when find_duplicate_candidates returns a candidate.",
+  "pairs": [
+    {
+      "left": "T01",
+      "right": "T04",
+      "is_duplicate": true,
+      "rationale": "Same Robotics Demo Night occurrence, announced twice.",
+      "predicted_duplicate": true,
+      "candidate_score": 100.0,
+      "candidate_reason": "Similar event name and date; location matches",
+      "left_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      }
+    },
+    {
+      "left": "T01",
+      "right": "P01",
+      "is_duplicate": true,
+      "rationale": "Same Robotics Demo Night occurrence in text and poster form.",
+      "predicted_duplicate": true,
+      "candidate_score": 100.0,
+      "candidate_reason": "Similar event name and date; location matches",
+      "left_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      }
+    },
+    {
+      "left": "T04",
+      "right": "P01",
+      "is_duplicate": true,
+      "rationale": "Both repeat the Robotics Demo Night occurrence.",
+      "predicted_duplicate": true,
+      "candidate_score": 100.0,
+      "candidate_reason": "Similar event name and date; location matches",
+      "left_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      }
+    },
+    {
+      "left": "T05",
+      "right": "T06",
+      "is_duplicate": true,
+      "rationale": "Same Chess Club Blitz occurrence, phrased differently.",
+      "predicted_duplicate": true,
+      "candidate_score": 100.0,
+      "candidate_reason": "Similar event name and date; location matches",
+      "left_extracted": {
+        "event_name": "Chess Club Blitz",
+        "date": "2027-01-17",
+        "time": "17:00",
+        "location": "Library Room 204",
+        "category": "Games",
+        "ticket_price": "$2",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Chess Club Blitz",
+        "date": "2027-01-17",
+        "time": "17:00",
+        "location": "Library Room 204",
+        "category": "Games",
+        "ticket_price": "$2",
+        "food_provided": true
+      }
+    },
+    {
+      "left": "T02",
+      "right": "T23",
+      "is_duplicate": true,
+      "rationale": "Same Campus Jazz Evening occurrence, announced twice.",
+      "predicted_duplicate": true,
+      "candidate_score": 100.0,
+      "candidate_reason": "Similar event name and date; location matches",
+      "left_extracted": {
+        "event_name": "Campus Jazz Evening",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "Student Union",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": false
+      },
+      "right_extracted": {
+        "event_name": "Campus Jazz Evening",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "Student Union",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": false
+      }
+    },
+    {
+      "left": "P02",
+      "right": "P04",
+      "is_duplicate": true,
+      "rationale": "Same Campus Film Screening poster event.",
+      "predicted_duplicate": true,
+      "candidate_score": 100.0,
+      "candidate_reason": "Similar event name and date; location matches",
+      "left_extracted": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "North Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "North Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": true
+      }
+    },
+    {
+      "left": "T01",
+      "right": "T07",
+      "is_duplicate": false,
+      "rationale": "Similar title and same date/time, but the event name suffix and venue identify a distinct event.",
+      "predicted_duplicate": false,
+      "candidate_score": null,
+      "candidate_reason": null,
+      "left_extracted": {
+        "event_name": "Robotics Demo Night",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Engineering Hall",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Robotics Demo Night II",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Innovation Lab",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": null
+      }
+    },
+    {
+      "left": "T08",
+      "right": "T09",
+      "is_duplicate": false,
+      "rationale": "Similar Jazz on/in the Quad titles but different named venues.",
+      "predicted_duplicate": false,
+      "candidate_score": null,
+      "candidate_reason": null,
+      "left_extracted": {
+        "event_name": "Jazz in the Quad",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "North Quad",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": null
+      },
+      "right_extracted": {
+        "event_name": "Jazz on the Quad",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "South Quad",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "left": "T15",
+      "right": "T16",
+      "is_duplicate": false,
+      "rationale": "Same film title and time but separate theater rooms.",
+      "predicted_duplicate": false,
+      "candidate_score": null,
+      "candidate_reason": null,
+      "left_extracted": {
+        "event_name": "Silent Cinema",
+        "date": null,
+        "time": null,
+        "location": null,
+        "category": "Film",
+        "ticket_price": "Free",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Silent Cinema",
+        "date": "2027-01-21",
+        "time": "18:00",
+        "location": "Theater Room 2",
+        "category": "Film",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "left": "P02",
+      "right": "P03",
+      "is_duplicate": false,
+      "rationale": "Same screening title and schedule but North versus South Theater.",
+      "predicted_duplicate": false,
+      "candidate_score": null,
+      "candidate_reason": null,
+      "left_extracted": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "North Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Campus Film Screening",
+        "date": "2027-02-01",
+        "time": "18:30",
+        "location": "South Theater",
+        "category": "Film",
+        "ticket_price": "$4",
+        "food_provided": null
+      }
+    },
+    {
+      "left": "T02",
+      "right": "T08",
+      "is_duplicate": false,
+      "rationale": "Jazz-themed events at different venues with different event names.",
+      "predicted_duplicate": false,
+      "candidate_score": null,
+      "candidate_reason": null,
+      "left_extracted": {
+        "event_name": "Campus Jazz Evening",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "Student Union",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": false
+      },
+      "right_extracted": {
+        "event_name": "Jazz in the Quad",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "location": "North Quad",
+        "category": "Music",
+        "ticket_price": "Free",
+        "food_provided": null
+      }
+    },
+    {
+      "left": "T05",
+      "right": "T07",
+      "is_duplicate": false,
+      "rationale": "Different event names and dates; a negative comparison for same-day events.",
+      "predicted_duplicate": false,
+      "candidate_score": null,
+      "candidate_reason": null,
+      "left_extracted": {
+        "event_name": "Chess Club Blitz",
+        "date": "2027-01-17",
+        "time": "17:00",
+        "location": "Library Room 204",
+        "category": "Games",
+        "ticket_price": "$2",
+        "food_provided": true
+      },
+      "right_extracted": {
+        "event_name": "Robotics Demo Night II",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "location": "Innovation Lab",
+        "category": "Technology",
+        "ticket_price": "$5",
+        "food_provided": null
+      }
+    }
+  ]
+}
